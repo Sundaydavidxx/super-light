@@ -1,0 +1,549 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;           /* very light gray-white */
+  color: #0d1b2a;               /* deep navy text */
+  line-height: 1.6;
+}
+
+.header {
+  background: #0d1b2a;           /* deep navy */
+  color: white;
+  padding: 1.2rem 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  font-size: 1.9rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo i {
+  color: #3a86ff;              /* accent blue sparkle */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #a5d8ff;              /* light blue hover */
+}
+
+.btn-primary {
+  background:  #0d1b2a;               /* bright accent blue */
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background:  #0d1b2a;     
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(58, 134, 255, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color:  white;     
+  border: 2px solid  white;     
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  background:  #0d1b2a;     
+  color: white;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(
+      rgba(13, 27, 42, 0.78),
+      rgba(13, 27, 42, 0.85)
+    ),
+    url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 140px 20px 100px;
+}
+
+.hero h1 {
+  font-size: 3.4rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.hero p {
+  font-size: 1.35rem;
+  margin-bottom: 2.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.trust-badges {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 1.1rem;
+}
+
+.trust-badges span {
+  background: rgba(255,255,255,0.15);
+  padding: 8px 18px;
+  border-radius: 50px;
+  backdrop-filter: blur(4px);
+}
+
+/* SERVICES */
+.services {
+  padding: 80px 5%;
+  background: white;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+  color: #0d1b2a;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 10px 10px 10px rgba(13, 27, 42, 0.08);
+  transition: all 0.35s ease;
+  border: 2px solid #e2e8f0;
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 50px rgba(13, 27, 42, 0.12);
+  border-color:  #0d1b2a;     
+}
+
+.service-card h3 {
+  padding: 0 24px 16px;
+  color: #0d1b2a;
+}
+
+.service-card p {
+  padding: 0 24px 24px;
+  color: #4b5563;
+}
+
+.service-card button {
+  width: 100%;
+  border-radius: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  padding: 16px;
+  font-size: 1.05rem;
+}
+
+.booking{
+     padding: 80px 5%;
+  background: #f8f9fa;
+}
+
+
+/* CALCULATOR */
+.quote-section {
+  padding: 80px 5%;
+  background: #f8f9fa;
+}
+
+.quote-section h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 2.5rem;
+  color: #0d1b2a;
+}
+
+.calculator {
+  max-width: 540px;
+  margin: 0 auto;
+  background: white;
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(13, 27, 42, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #0d1b2a;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.total {
+  margin: 2rem 0;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+#total-price {
+  color:  #0d1b2a;     
+}
+
+/* More sections (testimonials, booking, footer) can follow similar navy/white logic */
+
+footer {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 2.5rem;
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.6rem; padding: 100px 15px 70px; }
+  .hero-buttons { flex-direction: column; gap: 1rem; }
+}
+
+/* Booking section – match quote calculator look */
+.booking {
+  padding: 80px 5%;
+  background: #f8f9fa;           /* same light bg as quote */
+}
+
+.section-container {
+  max-width: 540px;              /* same width as calculator */
+  margin: 0 auto;
+  background: white;
+  padding: 45px;                 /* generous padding like calculator */
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(13, 27, 42, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.booking h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 2.5rem;
+  color: #0d1b2a;
+}
+
+/* Form styling – clean & modern like pic 2 */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;                   /* nice spacing between fields */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #0d1b2a;
+  font-size: 1.05rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color:  #0d1b2a;     
+  box-shadow: 0 0 0 3px rgba(58, 134, 255, 0.15);
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+/* Button – match the blue Proceed to Booking button */
+.booking-form .btn-primary.full {
+  margin-top: 1.5rem;
+  padding: 16px;
+  font-size: 1.15rem;
+  border-radius: 12px;           /* slightly softer than 50px */
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .section-container {
+    padding: 32px 24px;
+  }
+}
+
+.payment-section {
+  padding: 80px 5%;
+  background: #f8f9fa;
+}
+
+.payment-section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.secure-note {
+  text-align: center;
+  color: #4b5563;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.secure-note i {
+  color:  #0d1b2a;     
+  margin-right: 8px;
+}
+
+/* Card Preview */
+.card-preview-container {
+  perspective: 1000px;
+  max-width: 420px;
+  margin: 0 auto 40px;
+}
+
+.credit-card {
+  width: 100%;
+  height: 240px;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 20px 50px rgba(13, 27, 42, 0.2);
+  border-radius: 16px;
+}
+
+.credit-card.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 24px;
+  background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
+  color: white;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+.card-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color:  #0d1b2a;     
+}
+
+.card-number {
+  font-size: 1.8rem;
+  letter-spacing: 4px;
+  margin: 30px 0 40px;
+  font-family: monospace;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}
+
+.card-holder label, .card-expiry label {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.card-magnetic-strip {
+  height: 50px;
+  background: #000;
+  margin: 30px 0 20px;
+}
+
+.card-cvv-box {
+  background: #fff;
+  color: #000;
+  padding: 12px;
+  border-radius: 8px;
+  width: 80px;
+  text-align: center;
+  margin-left: auto;
+}
+
+.card-signature-strip {
+  height: 40px;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* Form */
+.payment-form {
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group.half {
+  flex: 1;
+}
+
+.payment-form input {
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.payment-form input:focus {
+  border-color:  #0d1b2a;     
+  box-shadow: 0 0 0 3px rgba(58, 134, 255, 0.15);
+}
+
+.secure-footer {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+
+
+/* Highlight when scrolled to */
+#payment:target {
+  animation: highlight 2s ease-out;
+}
+
+@keyframes highlight {
+  0%   { background: rgba(58, 134, 255, 0.08); }
+  100% { background: transparent; }
+}
+
+
+
+
+
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* make cards same height */
+  overflow: hidden;
+}
+
+.service-image {
+  width: 100%;
+  height: 180px;           /* fixed height for consistency */
+  object-fit: cover;       /* crop nicely without distortion */
+  object-position: center;
+}
+
+.service-info {
+  padding: 16px 20px;
+  flex-grow: 1;
+  text-align: center;
+}
+
+.service-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #0d1b2a;
+}
+
+.service-info p {
+  color: #4b5563;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.service-card button {
+  margin-top: auto;        /* push button to bottom */
+  border-radius: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  padding: 16px;
+  font-size: 1.05rem;
+}
+
+/* Optional hover effect on image */
+.service-card:hover .service-image {
+  transform: scale(1.08);
+  transition: transform 0.4s ease;
+}

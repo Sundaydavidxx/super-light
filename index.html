@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SparkleLite - Professional Cleaning in Port Harcourt</title>
+  <link rel="stylesheet" href="../part two/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <i class="fas fa-sparkles"></i> SparkleLite
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#quote">Get Quote</a>
+      <a href="#book">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn-primary">Call 0803 123 4567</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Spotless Homes & Offices in Port Harcourt</h1>
+      <p>Professional cleaning services you can trust. Same-day booking available.</p>
+      <div class="hero-buttons">
+        <a href="#quote" class="btn-primary">Get Instant Quote</a>
+        <a href="#book" class="btn-secondary">Book Now</a>
+      </div>
+      <div class="trust-badges">
+        <span>100% Satisfaction</span>
+        <span>Trained & Uniformed Staff</span>
+        <span>Eco-Friendly Products</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <h2>Our Cleaning Services</h2>
+    <div class="services-grid" id="services-grid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- QUOTE CALCULATOR -->
+  <section id="quote" class="quote-section">
+    <h2>Get Instant Quote</h2>
+    <div class="calculator">
+      <div class="form-group">
+        <label>Service Type</label>
+        <select id="service-type">
+          <!-- Filled by JS -->
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Property Size (sqft)</label>
+        <input type="number" id="size" value="1000" min="500" step="100"/>
+      </div>
+      <div class="form-group">
+        <label>Frequency</label>
+        <select id="frequency">
+          <option value="1">One-time</option>
+          <option value="0.9" selected>Weekly (10% off)</option>
+          <option value="0.85">Bi-weekly (15% off)</option>
+        </select>
+      </div>
+      <div class="total">
+        <strong>Total Estimate:</strong>
+        <span id="total-price">₦45,000</span>
+      </div>
+      <button class="btn-primary full" onclick="bookNow()">Proceed to Booking</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-slider" id="slider">
+      <!-- JS will add cards -->
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+ <!-- BOOKING FORM – now styled like the quote calculator -->
+<section id="book" class="booking">
+  <div class="section-container">
+    <h2>Book Your Cleaning</h2>
+    <form id="booking-form" class="booking-form">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="0803 xxx xxxx" required>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address in Port Harcourt</label>
+        <input type="text" id="address" placeholder="Street, Area, Port Harcourt" required>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <button type="submit" class="btn-primary full" onclick="bookNow()" >Confirm Booking</button>
+    </form>
+  </div>
+</section>
+
+<!-- PAYMENT SECTION – Add Debit/Credit Card -->
+<section id="payment" class="payment-section">
+  <div class="section-container">
+    <h2>Add Debit or Credit Card</h2>
+    <p class="secure-note"><i class="fas fa-lock"></i> Secured & encrypted payment</p>
+
+    <!-- Card Preview -->
+    <div class="card-preview-container">
+      <div class="credit-card" id="card-preview">
+        <!-- Front -->
+        <div class="card-front">
+          <div class="card-logo" id="card-logo">VISA</div>
+          <div class="card-number" id="card-number-display">•••• •••• •••• ••••</div>
+          <div class="card-info">
+            <div class="card-holder">
+              <label>CARD HOLDER</label>
+              <span id="card-holder-display">FULL NAME</span>
+            </div>
+            <div class="card-expiry">
+              <label>EXPIRES</label>
+              <span id="expiry-display">MM / YY</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Back -->
+        <div class="card-back">
+          <div class="card-magnetic-strip"></div>
+          <div class="card-cvv-box">
+            <label>CVV</label>
+            <div class="cvv" id="cvv-display">•••</div>
+          </div>
+          <div class="card-signature-strip"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <form id="payment-form" class="payment-form">
+      <div class="form-group">
+        <label for="card-number">Card Number</label>
+        <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" required>
+      </div>
+
+      <div class="form-group">
+        <label for="card-name">Name on Card</label>
+        <input type="text" id="card-name" placeholder="John Doe" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group half">
+          <label for="expiry">Expiry Date (MM/YY)</label>
+          <input type="text" id="expiry" placeholder="MM / YY" maxlength="5" required>
+        </div>
+
+        <div class="form-group half">
+          <label for="cvv">CVV / CVC</label>
+          <input type="text" id="cvv" placeholder="123" maxlength="4" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="billing-zip">Billing ZIP/Postal Code (optional)</label>
+        <input type="text" id="billing-zip" placeholder="500001">
+      </div>
+
+      <button type="submit" class="btn-primary full">Add Card & Pay ₦<span id="pay-amount">45,000</span></button>
+
+      <p class="secure-footer">Your payment info is secure. We support Visa, Mastercard, Verve.</p>
+    </form>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 SparkleClean Port Harcourt • Rivers State</p>
+  </footer>
+
+  <script src="../part two/java.js"></script>
+</body>
+</html>
